@@ -1,86 +1,118 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>FES Institute</title>
-</head>
-<body>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
     <section>
-        <nav>
-            <img src="./assets/FES.svg" alt="FES img">
+      <nav>
+        <img src="./assets/FES.svg" class="logo" alt="FES img" />
         <ul>
-            <li><a href="#about"></a>About</li>
-            <li><a href="#discord"></a>Discord</li>
-            <li><a href="#contact"></a>Contact</li>
+          <li><a href="#about"></a>About</li>
+          <li><a href="#discord"></a>Discord</li>
+          <li><a href="#contact"></a>Contact</li>
         </ul>
-        </nav>
-        <header>
-            <div>
-                <h1>Best Place To Learn Frontend</h1>
-                <p>Go from absolute beginner to pro with a simplified process</p>
-                <button>Start now</button>
-            </div>
-            <figure>
-                <img src="./assets/laptop.png" alt="Front Page">
-            </figure>
-        </header>
+      </nav>
+      <header>
+        <div class="row">
+          <div>
+            <h1>
+              Best place to learn <br />
+              Frontend
+            </h1>
+            <p class="subheader">
+              Go from absolute beginner to pro with a <br />
+              simplified process
+            </p>
+            <button id="start_btn">Start now</button>
+          </div>
+          <figure>
+            <img src="./assets/laptop.png" alt="Front Page" />
+          </figure>
+        </div>
+      </header>
     </section>
 
     <main>
-        <section id="about">
-            <h2>About</h2>
-            <div>
-            <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor tempore, placeat voluptate suscipit ab modi expedita? Optio beatae excepturi officiis est velit corporis laborum modi cupiditate ullam facilis, doloremque soluta.
-            </p>
-            <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor tempore, placeat voluptate suscipit ab modi expedita? Optio beatae excepturi officiis est velit corporis laborum modi cupiditate ullam facilis, doloremque soluta.
-            </p>
+      <section id="about">
+        <h2>About</h2>
+        <div class="row">
+          <div class="section__description">
+            <div class="section__description--wrapper">
+              <p class="section__description--para">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Consequuntur exercitationem facere nihil eius minus! Minus esse
+                quam illum quaerat suscipit dolores qui, tempore ut nam quia ab,
+                sapiente alias. Unde, magnam? Corrupti explicabo, autem tempore
+                culpa nemo excepturi maiores repudiandae.
+              </p>
+              <p class="section__description--para">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus
+                alias cumque aspernatur labore architecto suscipit odio
+                distinctio qui beatae sapiente magnam eius enim maxime, vitae
+                nisi, porro, libero tempore eaque.
+              </p>
             </div>
-            <figure>
-                <img src="./assets/about.jpg" alt="About Page">
+            <figure class="about__img--wrapper">
+              <img src="./assets/about.jpg" alt="About Page" />
             </figure>
-        </section>
-        <section id="discord">
-            <h2>Discord</h2>
-            <figure>
-                <img src="./assets/discord.png" alt="Discord Page">
+          </div>
+        </div>
+      </section>
+
+      <section id="discord">
+        <h2>Discord</h2>
+        <div class="row">
+          <div class="section__description">
+            <figure class="about__img--wrapper">
+              <img src="./assets/discord.png" alt="" />
             </figure>
-            <div>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit, odit ea qui similique laudantium voluptatem cumque unde officiis, quibusdam ullam dolor quam incidunt quis consequuntur repudiandae, aliquid beatae voluptatum quod.
-                </p>
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit, odit ea qui similique laudantium voluptatem cumque unde officiis, quibusdam ullam dolor quam incidunt quis consequuntur repudiandae, aliquid beatae voluptatum quod.
-                </p>
+            <div class="section__description--wrapper">
+              <p class="section__description--para">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est,
+                inventore. Cum ullam necessitatibus, repellendus ad perferendis
+                ratione praesentium mollitia fugit eveniet beatae nobis
+                voluptatem tempora delectus aut labore placeat nam quas
+                molestiae quaerat? Asperiores animi, molestias laborum
+                reiciendis eveniet possimus.
+              </p>
+              <p class="section__description--para">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Excepturi, rerum vitae? Repellat cumque ratione, sit soluta iste
+                non tenetur, voluptas, suscipit asperiores exercitationem fugiat
+                eligendi.
+              </p>
             </div>
-        </section>
-        <section id="contact">
-            <h2>Contact</h2>
-            <form action="">
-                <span>Email</span>
-                <input type="text" placeholder="mainjane@example.com">
-                <span>Message</span>
-                <textarea type="text" placeholder="Send me a message if you like the website!"></textarea>
-                <div>
-                    <button>Submit</button>
-                </div>
-            </form>
-        </section>
+          </div>
+        </div>
+      </section>
+      <section id="contact">
+        <h2>Contact</h2>
+        <form action="">
+          <span>Email</span>
+          <input type="email" placeholder="mainjane@example.com" />
+          <span>Message</span>
+          <textarea
+            type="text"
+            placeholder="Send me a message if you like the website!"
+          ></textarea>
+          <button>Submit</button>
+        </form>
+      </section>
     </main>
 
     <footer>
-        <img src="./assets/FES.svg" alt="">
-        <div>
-            <a href="#about">About</a>
-            <a href="#discord">Discord</a>
-            <a href="#contact">Contact</a>
-            <a href="">Courses</a>
-        </div>
-        <p>
-            Copyright Frontend simplified
-        </p>
+      <img class="footer__logo" src="./assets/FES.svg" alt="" />
+      <div class="footer__links">
+        <a class="footer__link" href="#about">About</a>
+        <a class="footer__link" href="#discord">Discord</a>
+        <a class="footer__link" href="#contact">Contact</a>
+        <a class="footer__link" href="">Courses</a>
+      </div>
+      <p>Copyright Frontend Simplified</p>
     </footer>
-</body>
+  </body>
 </html>
